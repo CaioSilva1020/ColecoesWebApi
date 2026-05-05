@@ -1,0 +1,112 @@
+[
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetArrays",
+    "RelativePath": "api/Colecoes/arrays",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetConcurrent",
+    "RelativePath": "api/Colecoes/concurrent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetDictionaries",
+    "RelativePath": "api/Colecoes/dictionaries",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetHashSet",
+    "RelativePath": "api/Colecoes/hashset",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetIEnumerable",
+    "RelativePath": "api/Colecoes/ienumerable",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetLinkedList",
+    "RelativePath": "api/Colecoes/linkedlist",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetLists",
+    "RelativePath": "api/Colecoes/lists",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetQueue",
+    "RelativePath": "api/Colecoes/queue",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetSorted",
+    "RelativePath": "api/Colecoes/sorted",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetSpanMemory",
+    "RelativePath": "api/Colecoes/span-memory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ColecoesWebApi.Api.Controllers.ColecoesController",
+    "Method": "GetStack",
+    "RelativePath": "api/Colecoes/stack",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

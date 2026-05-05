@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|c:\\users\\silva\\onedrive\\desktop\\colecoeswebapi\\colecoeswebapi.api\\controllers\\colecoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|solutionrelative:colecoeswebapi.api\\controllers\\colecoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|c:\\users\\silva\\onedrive\\desktop\\colecoeswebapi\\colecoeswebapi.api\\colecoeswebapi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|solutionrelative:colecoeswebapi.api\\colecoeswebapi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|c:\\users\\silva\\onedrive\\desktop\\colecoeswebapi\\colecoeswebapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|solutionrelative:colecoeswebapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|c:\\users\\silva\\onedrive\\desktop\\colecoeswebapi\\colecoeswebapi.api\\colecoeswebapi.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{862A5BF7-B804-4D71-82EA-A824E3296FC7}|ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj|solutionrelative:colecoeswebapi.api\\colecoeswebapi.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ColecoesWebApi.Api.http",
+              "DocumentMoniker": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\ColecoesWebApi.Api.http",
+              "RelativeDocumentMoniker": "ColecoesWebApi.Api\\ColecoesWebApi.Api.http",
+              "ToolTip": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\ColecoesWebApi.Api.http",
+              "RelativeToolTip": "ColecoesWebApi.Api\\ColecoesWebApi.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-05T20:40:32.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ColecoesWebApi.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\Program.cs",
+              "RelativeToolTip": "ColecoesWebApi.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T20:39:49.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ColecoesWebApi.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj",
+              "RelativeDocumentMoniker": "ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj",
+              "ToolTip": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj",
+              "RelativeToolTip": "ColecoesWebApi.Api\\ColecoesWebApi.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-05T20:33:03.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ColecoesController.cs",
+              "DocumentMoniker": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\Controllers\\ColecoesController.cs",
+              "RelativeDocumentMoniker": "ColecoesWebApi.Api\\Controllers\\ColecoesController.cs",
+              "ToolTip": "C:\\Users\\silva\\OneDrive\\Desktop\\ColecoesWebApi\\ColecoesWebApi.Api\\Controllers\\ColecoesController.cs",
+              "RelativeToolTip": "ColecoesWebApi.Api\\Controllers\\ColecoesController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T20:20:50.397Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

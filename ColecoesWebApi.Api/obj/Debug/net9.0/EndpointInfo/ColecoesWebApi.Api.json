@@ -1,0 +1,142 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ColecoesWebApi.Api",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Colecoes/arrays": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/lists": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/dictionaries": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/hashset": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/queue": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/stack": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/linkedlist": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/sorted": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/concurrent": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/ienumerable": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Colecoes/span-memory": {
+      "get": {
+        "tags": [
+          "Colecoes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}
